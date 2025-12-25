@@ -1,0 +1,150 @@
+Course ID,Course Name,Instructor,Size,isLab,Program,Semester
+CSCCS101,ICT,Dr. Yasir,50,No,BSCS,1
+LABCS102,ICT Lab,Dr. Yasir,50,Yes,BSCS,1
+CSCCS103,Calculus I,Dr. Adnan,50,No,BSCS,1
+CSCCS104,English Comp,Mr. Shoaib,50,No,BSCS,1
+CSCCS105,App Physics,Ms. Hina,50,No,BSCS,1
+CSCCS201,Prog Fundamentals,Dr. Majid,50,No,BSCS,2
+LABCS202,PF Lab,Dr. Majid,50,Yes,BSCS,2
+CSCCS203,Calculus II,Engr. Asim,50,No,BSCS,2
+CSCCS204,Comm Skills,Ms. Sana,50,No,BSCS,2
+CSCCS205,DLD,Mr. Bilal,50,No,BSCS,2
+LABCS206,DLD Lab,Mr. Bilal,50,Yes,BSCS,2
+CSCCS301,OOP,Dr. Basit,50,No,BSCS,3
+LABCS302,OOP Lab,Dr. Basit,50,Yes,BSCS,3
+CSCCS303,Data Structures,Mr. Jawad,50,No,BSCS,3
+LABCS304,DS Lab,Mr. Jawad,50,Yes,BSCS,3
+CSCCS305,Lin Algebra,Ms. Sidra,50,No,BSCS,3
+CSCCS401,Database Sys,Dr. Ayesha,50,No,BSCS,4
+LABCS402,DB Lab,Dr. Ayesha,50,Yes,BSCS,4
+CSCCS403,Op Systems,Mr. Zaheer,50,No,BSCS,4
+LABCS404,OS Lab,Mr. Zaheer,50,Yes,BSCS,4
+CSCCS405,Stats & Prob,Hybrid Faculty,100,No,BSCS,4
+CSCCS406,Analysis of Algo,Dr. Yasir,50,No,BSCS,4
+CSCCS501,Software Eng,Dr. Adnan,50,No,BSCS,5
+CSCCS502,Compiler Const,Mr. Shoaib,50,No,BSCS,5
+CSCCS601,Mobile Dev,Ms. Hina,50,No,BSCS,6
+CSCCS602,Num Computing,Dr. Majid,50,No,BSCS,6
+CSCCS701,FYP-I,Engr. Asim,50,No,BSCS,7
+CSCCS702,Prof Practices,Ms. Sana,50,No,BSCS,7
+CSCCS703,Cloud Comp,Mr. Bilal,50,No,BSCS,7
+CSCCS801,FYP-II,Dr. Basit,50,No,BSCS,8
+CSCCS802,Tech Writing,Mr. Jawad,50,No,BSCS,8
+CSCCS803,DevOps,Ms. Sidra,50,No,BSCS,8
+CSCAI101,ICT,Dr. Ayesha,50,No,BSAI,1
+LABAI102,ICT Lab,Dr. Ayesha,50,Yes,BSAI,1
+CSCAI103,Calculus I,Mr. Zaheer,50,No,BSAI,1
+CSCAI104,English Comp,Hybrid Faculty,100,No,BSAI,1
+CSCAI105,App Physics,Dr. Yasir,50,No,BSAI,1
+CSCAI201,Prog Fundamentals,Dr. Adnan,50,No,BSAI,2
+LABAI202,PF Lab,Dr. Adnan,50,Yes,BSAI,2
+CSCAI203,Calculus II,Mr. Shoaib,50,No,BSAI,2
+CSCAI204,Comm Skills,Ms. Hina,50,No,BSAI,2
+CSCAI205,DLD,Dr. Majid,50,No,BSAI,2
+LABAI206,DLD Lab,Dr. Majid,50,Yes,BSAI,2
+CSCAI301,OOP,Engr. Asim,50,No,BSAI,3
+LABAI302,OOP Lab,Engr. Asim,50,Yes,BSAI,3
+CSCAI303,Lin Algebra,Ms. Sana,50,No,BSAI,3
+CSCAI304,Intro to AI,Mr. Bilal,50,No,BSAI,3
+CSCAI401,Database Sys,Dr. Basit,50,No,BSAI,4
+LABAI402,DB Lab,Dr. Basit,50,Yes,BSAI,4
+CSCAI403,Stats & Prob,Mr. Jawad,50,No,BSAI,4
+CSCAI404,Analysis of Algo,Ms. Sidra,50,No,BSAI,4
+CSCAI501,Machine Learning,Dr. Ayesha,50,No,BSAI,5
+LABAI502,ML Lab,Dr. Ayesha,50,Yes,BSAI,5
+CSCAI601,Computer Vision,Mr. Zaheer,50,No,BSAI,6
+CSCAI602,Num Computing,Hybrid Faculty,100,No,BSAI,6
+CSCAI701,FYP-I,Dr. Yasir,50,No,BSAI,7
+CSCAI702,Prof Practices,Dr. Adnan,50,No,BSAI,7
+CSCAI703,Deep Learning,Mr. Shoaib,50,No,BSAI,7
+CSCAI801,FYP-II,Ms. Hina,50,No,BSAI,8
+CSCAI802,Tech Writing,Dr. Majid,50,No,BSAI,8
+CSCAI803,NLP,Engr. Asim,50,No,BSAI,8
+CSCSE101,ICT,Ms. Sana,50,No,BSSE,1
+LABSE102,ICT Lab,Ms. Sana,50,Yes,BSSE,1
+CSCSE103,Calculus I,Mr. Bilal,50,No,BSSE,1
+CSCSE104,English Comp,Dr. Basit,50,No,BSSE,1
+CSCSE105,Intro to SE,Mr. Jawad,50,No,BSSE,1
+CSCSE201,Prog Fundamentals,Ms. Sidra,50,No,BSSE,2
+LABSE202,PF Lab,Ms. Sidra,50,Yes,BSSE,2
+CSCSE203,Calculus II,Dr. Ayesha,50,No,BSSE,2
+CSCSE204,Comm Skills,Mr. Zaheer,50,No,BSSE,2
+CSCSE205,Discrete Struct,Hybrid Faculty,100,No,BSSE,2
+CSCSE301,OOP,Dr. Yasir,50,No,BSSE,3
+LABSE302,OOP Lab,Dr. Yasir,50,Yes,BSSE,3
+CSCSE303,Data Structures,Dr. Adnan,50,No,BSSE,3
+LABSE304,DS Lab,Dr. Adnan,50,Yes,BSSE,3
+CSCSE305,Lin Algebra,Mr. Shoaib,50,No,BSSE,3
+CSCSE401,Database Sys,Ms. Hina,50,No,BSSE,4
+LABSE402,DB Lab,Ms. Hina,50,Yes,BSSE,4
+CSCSE403,Op Systems,Dr. Majid,50,No,BSSE,4
+LABSE404,OS Lab,Dr. Majid,50,Yes,BSSE,4
+CSCSE405,Stats & Prob,Engr. Asim,50,No,BSSE,4
+CSCSE501,Software Eng,Ms. Sana,50,No,BSSE,5
+CSCSE502,Web Eng,Mr. Bilal,50,No,BSSE,5
+LABSE503,Web Lab,Mr. Bilal,50,Yes,BSSE,5
+CSCSE601,Mobile Dev,Dr. Basit,50,No,BSSE,6
+CSCSE602,Num Computing,Mr. Jawad,50,No,BSSE,6
+CSCSE701,FYP-I,Ms. Sidra,50,No,BSSE,7
+CSCSE702,Prof Practices,Dr. Ayesha,50,No,BSSE,7
+CSCSE703,Cloud Comp,Mr. Zaheer,50,No,BSSE,7
+CSCSE801,FYP-II,Hybrid Faculty,100,No,BSSE,8
+CSCSE802,Tech Writing,Dr. Yasir,50,No,BSSE,8
+CSCSE803,DevOps,Dr. Adnan,50,No,BSSE,8
+CSCDS101,ICT,Mr. Shoaib,50,No,BSDS,1
+LABDS102,ICT Lab,Mr. Shoaib,50,Yes,BSDS,1
+CSCDS103,Calculus I,Ms. Hina,50,No,BSDS,1
+CSCDS104,English Comp,Dr. Majid,50,No,BSDS,1
+CSCDS105,App Physics,Engr. Asim,50,No,BSDS,1
+CSCDS201,Prog Fundamentals,Ms. Sana,50,No,BSDS,2
+LABDS202,PF Lab,Ms. Sana,50,Yes,BSDS,2
+CSCDS203,Calculus II,Mr. Bilal,50,No,BSDS,2
+CSCDS204,Comm Skills,Dr. Basit,50,No,BSDS,2
+CSCDS205,Discrete Struct,Mr. Jawad,50,No,BSDS,2
+CSCDS301,OOP,Ms. Sidra,50,No,BSDS,3
+LABDS302,OOP Lab,Ms. Sidra,50,Yes,BSDS,3
+CSCDS303,Data Structures,Dr. Ayesha,50,No,BSDS,3
+LABDS304,DS Lab,Dr. Ayesha,50,Yes,BSDS,3
+CSCDS305,Lin Algebra,Mr. Zaheer,50,No,BSDS,3
+CSCDS401,Database Sys,Hybrid Faculty,100,No,BSDS,4
+LABDS402,DB Lab,Hybrid Faculty,100,Yes,BSDS,4
+CSCDS403,Stats & Prob,Dr. Yasir,50,No,BSDS,4
+CSCDS404,Analysis of Algo,Dr. Adnan,50,No,BSDS,4
+CSCDS501,Machine Learning,Mr. Shoaib,50,No,BSDS,5
+LABDS502,ML Lab,Mr. Shoaib,50,Yes,BSDS,5
+CSCDS601,Big Data,Ms. Hina,50,No,BSDS,6
+CSCDS602,Num Computing,Dr. Majid,50,No,BSDS,6
+CSCDS701,FYP-I,Engr. Asim,50,No,BSDS,7
+CSCDS702,Prof Practices,Ms. Sana,50,No,BSDS,7
+CSCDS703,Deep Learning,Mr. Bilal,50,No,BSDS,7
+CSCDS801,FYP-II,Dr. Basit,50,No,BSDS,8
+CSCDS802,Tech Writing,Mr. Jawad,50,No,BSDS,8
+CSCCY101,ICT,Ms. Sidra,50,No,BSCYS,1
+LABCY102,ICT Lab,Ms. Sidra,50,Yes,BSCYS,1
+CSCCY103,Calculus I,Dr. Ayesha,50,No,BSCYS,1
+CSCCY104,English Comp,Mr. Zaheer,50,No,BSCYS,1
+CSCCY105,Cyber Ethics,Hybrid Faculty,100,No,BSCYS,1
+CSCCY201,Prog Fundamentals,Dr. Yasir,50,No,BSCYS,2
+LABCY202,PF Lab,Dr. Yasir,50,Yes,BSCYS,2
+CSCCY203,Calculus II,Dr. Adnan,50,No,BSCYS,2
+CSCCY204,Comm Skills,Mr. Shoaib,50,No,BSCYS,2
+CSCCY205,DLD,Ms. Hina,50,No,BSCYS,2
+LABCY206,DLD Lab,Ms. Hina,50,Yes,BSCYS,2
+CSCCY301,OOP,Dr. Majid,50,No,BSCYS,3
+LABCY302,OOP Lab,Dr. Majid,50,Yes,BSCYS,3
+CSCCY303,Lin Algebra,Engr. Asim,50,No,BSCYS,3
+CSCCY304,Comp Networks,Ms. Sana,50,No,BSCYS,3
+CSCCY401,Database Sys,Mr. Bilal,50,No,BSCYS,4
+LABCY402,DB Lab,Mr. Bilal,50,Yes,BSCYS,4
+CSCCY403,Op Systems,Dr. Basit,50,No,BSCYS,4
+LABCY404,OS Lab,Dr. Basit,50,Yes,BSCYS,4
+CSCCY405,Stats & Prob,Mr. Jawad,50,No,BSCYS,4
+CSCCY501,Info Security,Ms. Sidra,50,No,BSCYS,5
+CSCCY601,Net Security,Dr. Ayesha,50,No,BSCYS,6
+CSCCY602,Num Computing,Mr. Zaheer,50,No,BSCYS,6
+CSCCY701,FYP-I,Hybrid Faculty,100,No,BSCYS,7
+CSCCY702,Prof Practices,Hybrid Faculty,100,No,BSCYS,7
+CSCCY703,Ethical Hacking,Hybrid Faculty,100,No,BSCYS,7
+CSCCY801,FYP-II,Hybrid Faculty,100,No,BSCYS,8
+CSCCY802,Tech Writing,Hybrid Faculty,100,No,BSCYS,8
+CSCCY803,Forensics,Hybrid Faculty,100,No,BSCYS,8
